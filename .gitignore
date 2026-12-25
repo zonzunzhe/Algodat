@@ -4,7 +4,6 @@
 *.ctxt
 
 # === File Arsip / Binary ===
-*.jar
 *.war
 *.nar
 *.ear
@@ -63,3 +62,7 @@ Thumbs.db
 desktop.ini
 Agent_Prompt.md
 generate_guide.py
+out/
+build/
+bin/
+*.docx
